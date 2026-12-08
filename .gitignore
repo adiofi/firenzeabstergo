@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+*.log
+playwright-report/
+test-results/
+.openai/
+data/cartography-source.json
+_site/
+__pycache__/
+*.pyc

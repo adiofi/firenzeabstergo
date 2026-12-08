@@ -1,0 +1,17 @@
+{
+  "name": "firenze-abstergo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Un recuerdo para Pablo y Laura. Florencia, Assassin's Creed II y la ciudad real.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "linkedom": "^0.18.15"
+  }
+}

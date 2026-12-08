@@ -1,0 +1,785 @@
+{
+  "title": "Firenze · Un recuerdo para Pablo y Laura",
+  "size": [
+    1200,
+    750
+  ],
+  "format": "WebP",
+  "created": "2026-12-08",
+  "places": [
+    {
+      "id": "ponte-vecchio",
+      "name": "Ponte Vecchio",
+      "images": [
+        {
+          "file": "./assets/images/ponte-vecchio-real.webp",
+          "type": "photograph",
+          "label": "Fotografía real",
+          "width": 1200,
+          "height": 750,
+          "bytes": 199888,
+          "alt": "Ponte Vecchio · fotografía del lugar",
+          "original_dimensions": [
+            1920,
+            1069
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "87526841faaa04f00488cf758b7b8c384cbe656b455bf2d641b35035df74b969"
+        },
+        {
+          "file": "./assets/images/ponte-vecchio-recreacion.webp",
+          "type": "ai_illustration",
+          "label": "Recreación artística · IA",
+          "width": 1200,
+          "height": 750,
+          "bytes": 186802,
+          "alt": "Ponte Vecchio · recreación artística con estética de videojuego renacentista",
+          "original_dimensions": [
+            1586,
+            992
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "8997a8772919b0a3c8ceff405b025c7c181d1c080fe3a28cf73a7b99c19a8ca8"
+        }
+      ],
+      "photo_credit": {
+        "author": "Ingo Mehling",
+        "title": "File:Ponte_Vecchio_from_Ponte_alle_Grazie.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Ponte_Vecchio_from_Ponte_alle_Grazie.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ponte_Vecchio_from_Ponte_alle_Grazie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "date": "2021-09-21 08:40:00",
+        "retrieved": "2026-12-08"
+      },
+      "illustration": {
+        "generator": "OpenAI · herramienta integrada de generación de imágenes",
+        "is_game_screenshot": false,
+        "historical_reconstruction_certified": false,
+        "photo_reference_used": false,
+        "license": "Contenido generado con IA; sin licencia fotográfica de terceros aplicada",
+        "reference_credit": null
+      },
+      "notes": []
+    },
+    {
+      "id": "santa-trinita",
+      "name": "Santa Trinita",
+      "images": [
+        {
+          "file": "./assets/images/santa-trinita-real.webp",
+          "type": "photograph",
+          "label": "Fotografía real",
+          "width": 1200,
+          "height": 750,
+          "bytes": 193950,
+          "alt": "Santa Trinita · fotografía del lugar",
+          "original_dimensions": [
+            1024,
+            768
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "a0e7c4fba2f12850caef8458501177e84f9a56888c399671e676232783fc0229"
+        },
+        {
+          "file": "./assets/images/santa-trinita-recreacion.webp",
+          "type": "ai_illustration",
+          "label": "Recreación artística · IA",
+          "width": 1200,
+          "height": 750,
+          "bytes": 191966,
+          "alt": "Santa Trinita · recreación artística con estética de videojuego renacentista",
+          "original_dimensions": [
+            1586,
+            992
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "030d2060daa84292775efcbfa23f0b751d948d01744583379248a3bc1b8404a5"
+        }
+      ],
+      "photo_credit": {
+        "author": "LivornoDP",
+        "title": "File:Basilica_di_Santa_Trinita,_Florence.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Basilica_di_Santa_Trinita,_Florence.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Basilica_di_Santa_Trinita%2C_Florence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "date": "2013-10-30",
+        "retrieved": "2026-12-08"
+      },
+      "illustration": {
+        "generator": "OpenAI · herramienta integrada de generación de imágenes",
+        "is_game_screenshot": false,
+        "historical_reconstruction_certified": false,
+        "photo_reference_used": true,
+        "license": "CC BY-SA 3.0",
+        "reference_credit": "https://commons.wikimedia.org/wiki/File:Basilica_di_Santa_Trinita,_Florence.jpg"
+      },
+      "notes": [
+        "Fuente fotográfica de 1024 px de ancho, ampliada moderadamente a 1200 px."
+      ]
+    },
+    {
+      "id": "palazzo-vecchio",
+      "name": "Palazzo Vecchio",
+      "images": [
+        {
+          "file": "./assets/images/palazzo-vecchio-real.webp",
+          "type": "photograph",
+          "label": "Fotografía real",
+          "width": 1200,
+          "height": 750,
+          "bytes": 182516,
+          "alt": "Palazzo Vecchio · fotografía del lugar",
+          "original_dimensions": [
+            1920,
+            1280
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "102a436b55ec7c271e7b39befece55e10b6bbf4191cc63a295358574d8f41db0"
+        },
+        {
+          "file": "./assets/images/palazzo-vecchio-recreacion.webp",
+          "type": "ai_illustration",
+          "label": "Recreación artística · IA",
+          "width": 1200,
+          "height": 750,
+          "bytes": 163472,
+          "alt": "Palazzo Vecchio · recreación artística con estética de videojuego renacentista",
+          "original_dimensions": [
+            1586,
+            992
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "3041c023b9ebbd40b5a431c2549da67ffe5cd27af5dd5603f91dd054647a79f5"
+        }
+      ],
+      "photo_credit": {
+        "author": "CEphoto, Uwe Aranas",
+        "title": "File:Florence Italy Remote-view-of-Palazzo-Vecchio-01.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Florence_Italy_Remote-view-of-Palazzo-Vecchio-01.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Florence_Italy_Remote-view-of-Palazzo-Vecchio-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "date": "2011-12-30",
+        "retrieved": "2026-12-08"
+      },
+      "illustration": {
+        "generator": "OpenAI · herramienta integrada de generación de imágenes",
+        "is_game_screenshot": false,
+        "historical_reconstruction_certified": false,
+        "photo_reference_used": false,
+        "license": "Contenido generado con IA; sin licencia fotográfica de terceros aplicada",
+        "reference_credit": null
+      },
+      "notes": []
+    },
+    {
+      "id": "piazza-della-signoria",
+      "name": "Piazza della Signoria",
+      "images": [
+        {
+          "file": "./assets/images/piazza-della-signoria-real.webp",
+          "type": "photograph",
+          "label": "Fotografía real",
+          "width": 1200,
+          "height": 750,
+          "bytes": 177066,
+          "alt": "Piazza della Signoria · fotografía del lugar",
+          "original_dimensions": [
+            1920,
+            957
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "c150aef86c2d6d0658597fe09a6732ccbb125f11505a95c4e0a4816d7564a1cd"
+        },
+        {
+          "file": "./assets/images/piazza-della-signoria-recreacion.webp",
+          "type": "ai_illustration",
+          "label": "Recreación artística · IA",
+          "width": 1200,
+          "height": 750,
+          "bytes": 191982,
+          "alt": "Piazza della Signoria · recreación artística con estética de videojuego renacentista",
+          "original_dimensions": [
+            1586,
+            992
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "6bf134e56268bd5356e4d42da8c8ed3ea2d48d5a2854cfed0a69aeb1f0eb269d"
+        }
+      ],
+      "photo_credit": {
+        "author": "Zolli",
+        "title": "File:Piazza_Signoria_-_Firenze.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Piazza_Signoria_-_Firenze.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Piazza_Signoria_-_Firenze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "date": "2013-08-18 21:05:00",
+        "retrieved": "2026-12-08"
+      },
+      "illustration": {
+        "generator": "OpenAI · herramienta integrada de generación de imágenes",
+        "is_game_screenshot": false,
+        "historical_reconstruction_certified": false,
+        "photo_reference_used": false,
+        "license": "Contenido generado con IA; sin licencia fotográfica de terceros aplicada",
+        "reference_credit": null
+      },
+      "notes": []
+    },
+    {
+      "id": "duomo",
+      "name": "Duomo · Santa Maria del Fiore",
+      "images": [
+        {
+          "file": "./assets/images/duomo-real.webp",
+          "type": "photograph",
+          "label": "Fotografía real",
+          "width": 1200,
+          "height": 750,
+          "bytes": 203928,
+          "alt": "Duomo · Santa Maria del Fiore · fotografía del lugar",
+          "original_dimensions": [
+            1920,
+            1285
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "69ed665312a29c5a9f4400ccb2800ce119cbfbcf0551fc2b68a87969dc593494"
+        },
+        {
+          "file": "./assets/images/duomo-recreacion.webp",
+          "type": "ai_illustration",
+          "label": "Recreación artística · IA",
+          "width": 1200,
+          "height": 750,
+          "bytes": 204654,
+          "alt": "Duomo · Santa Maria del Fiore · recreación artística con estética de videojuego renacentista",
+          "original_dimensions": [
+            1586,
+            992
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "0c90b89c21ef299597eb1d459e270884f1ffb37e75e639b4b655f5a8192aed52"
+        }
+      ],
+      "photo_credit": {
+        "author": "Gary Campbell-Hall",
+        "title": "File:Cattedrale_di_Santa_Maria_del_Fiore_–_Il_Duomo_di_Firenze.jpg",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "date": "2015-09-09 16:59:21",
+        "retrieved": "2026-12-08"
+      },
+      "illustration": {
+        "generator": "OpenAI · herramienta integrada de generación de imágenes",
+        "is_game_screenshot": false,
+        "historical_reconstruction_certified": false,
+        "photo_reference_used": true,
+        "license": "CC BY 2.0",
+        "reference_credit": "https://commons.wikimedia.org/wiki/File:Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg"
+      },
+      "notes": []
+    },
+    {
+      "id": "campanile-di-giotto",
+      "name": "Campanile de Giotto",
+      "images": [
+        {
+          "file": "./assets/images/campanile-di-giotto-real.webp",
+          "type": "photograph",
+          "label": "Fotografía real",
+          "width": 1200,
+          "height": 750,
+          "bytes": 205908,
+          "alt": "Campanile de Giotto · fotografía del lugar",
+          "original_dimensions": [
+            1920,
+            2880
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "618797d31e3d79996c667dffa4fb21ae00ecbce9ec36e858365d6d2f5229ddf9"
+        },
+        {
+          "file": "./assets/images/campanile-di-giotto-recreacion.webp",
+          "type": "ai_illustration",
+          "label": "Recreación artística · IA",
+          "width": 1200,
+          "height": 750,
+          "bytes": 192604,
+          "alt": "Campanile de Giotto · recreación artística con estética de videojuego renacentista",
+          "original_dimensions": [
+            1586,
+            992
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "801f38ba40c626bb7ab8816508b6a74da76aa087fefaef46686a46e17d8adfc6"
+        }
+      ],
+      "photo_credit": {
+        "author": "Thermos",
+        "title": "File:CampanileGiotto-01.jpg",
+        "license": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+        "source_page": "https://commons.wikimedia.org/wiki/File:CampanileGiotto-01.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/CampanileGiotto-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "date": "2006-06",
+        "retrieved": "2026-12-08"
+      },
+      "illustration": {
+        "generator": "OpenAI · herramienta integrada de generación de imágenes",
+        "is_game_screenshot": false,
+        "historical_reconstruction_certified": false,
+        "photo_reference_used": true,
+        "license": "CC BY-SA 2.5",
+        "reference_credit": "https://commons.wikimedia.org/wiki/File:CampanileGiotto-01.jpg"
+      },
+      "notes": [
+        "La fotografía muestra un detalle de la parte superior de la torre y su entorno, por su formato vertical original."
+      ]
+    },
+    {
+      "id": "santa-maria-novella",
+      "name": "Santa Maria Novella",
+      "images": [
+        {
+          "file": "./assets/images/santa-maria-novella-real.webp",
+          "type": "photograph",
+          "label": "Fotografía real",
+          "width": 1200,
+          "height": 750,
+          "bytes": 189086,
+          "alt": "Santa Maria Novella · fotografía del lugar",
+          "original_dimensions": [
+            1920,
+            1280
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "b5764c9f7f5bf618c52cb38362550475059cc4ebc48b96b585b1bea9385a0579"
+        },
+        {
+          "file": "./assets/images/santa-maria-novella-recreacion.webp",
+          "type": "ai_illustration",
+          "label": "Recreación artística · IA",
+          "width": 1200,
+          "height": 750,
+          "bytes": 196040,
+          "alt": "Santa Maria Novella · recreación artística con estética de videojuego renacentista",
+          "original_dimensions": [
+            1586,
+            992
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "eae7f8abd20292324bb1c860109fe0b7bea6ef0e8a63c84cfeb325e42b691b84"
+        }
+      ],
+      "photo_credit": {
+        "author": "Armin Kleiner",
+        "title": "File:Florence,_Santa_Maria_Novella,_facade.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Florence,_Santa_Maria_Novella,_facade.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Florence%2C_Santa_Maria_Novella%2C_facade.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "date": "2021-09-18 07:42:46",
+        "retrieved": "2026-12-08"
+      },
+      "illustration": {
+        "generator": "OpenAI · herramienta integrada de generación de imágenes",
+        "is_game_screenshot": false,
+        "historical_reconstruction_certified": false,
+        "photo_reference_used": true,
+        "license": "CC BY-SA 4.0",
+        "reference_credit": "https://commons.wikimedia.org/wiki/File:Florence,_Santa_Maria_Novella,_facade.jpg"
+      },
+      "notes": []
+    },
+    {
+      "id": "santa-croce",
+      "name": "Santa Croce",
+      "images": [
+        {
+          "file": "./assets/images/santa-croce-real.webp",
+          "type": "photograph",
+          "label": "Fotografía real",
+          "width": 1200,
+          "height": 750,
+          "bytes": 168334,
+          "alt": "Santa Croce · fotografía del lugar",
+          "original_dimensions": [
+            1920,
+            1280
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "39cae22cd866fc430c3fb9e6f8058935a0e5fcae222f780e012b1e4bf3d24634"
+        },
+        {
+          "file": "./assets/images/santa-croce-recreacion.webp",
+          "type": "ai_illustration",
+          "label": "Recreación artística · IA",
+          "width": 1200,
+          "height": 750,
+          "bytes": 189658,
+          "alt": "Santa Croce · recreación artística con estética de videojuego renacentista",
+          "original_dimensions": [
+            1586,
+            992
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "64278fce373a1eeb40a0421298c1aa4c910f3462859a5f19a9eba3aad1bf7303"
+        }
+      ],
+      "photo_credit": {
+        "author": "Txllxt TxllxT",
+        "title": "File:Firenze - Florence - Piazza di Santa Croce - View South on Dante Alighieri 1865 by Enrico Pazzi & Façade 1863 by Niccolò Matas in front of la Basilica di Santa Croce.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Firenze_-_Florence_-_Piazza_di_Santa_Croce_-_View_South_on_Dante_Alighieri_1865_by_Enrico_Pazzi_%26_Fa%C3%A7ade_1863_by_Niccol%C3%B2_Matas_in_front_of_la_Basilica_di_Santa_Croce.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Firenze_-_Florence_-_Piazza_di_Santa_Croce_-_View_South_on_Dante_Alighieri_1865_by_Enrico_Pazzi_%26_Fa%C3%A7ade_1863_by_Niccol%C3%B2_Matas_in_front_of_la_Basilica_di_Santa_Croce.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "date": "2010-04-20 16:30:07",
+        "retrieved": "2026-12-08"
+      },
+      "illustration": {
+        "generator": "OpenAI · herramienta integrada de generación de imágenes",
+        "is_game_screenshot": false,
+        "historical_reconstruction_certified": false,
+        "photo_reference_used": true,
+        "license": "CC BY-SA 4.0",
+        "reference_credit": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_la_Santa_Cruz,_Florencia,_Italia,_2022-09-18,_DD_95.jpg"
+      },
+      "notes": []
+    },
+    {
+      "id": "palazzo-medici",
+      "name": "Palazzo Medici Riccardi",
+      "images": [
+        {
+          "file": "./assets/images/palazzo-medici-real.webp",
+          "type": "photograph",
+          "label": "Fotografía real",
+          "width": 1200,
+          "height": 750,
+          "bytes": 204650,
+          "alt": "Palazzo Medici Riccardi · fotografía del lugar",
+          "original_dimensions": [
+            1920,
+            1539
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "c67343dd50b76b41cb52d596c304dd2559ffbcb2012a9b2e3790e38e08e15de4"
+        },
+        {
+          "file": "./assets/images/palazzo-medici-recreacion.webp",
+          "type": "ai_illustration",
+          "label": "Recreación artística · IA",
+          "width": 1200,
+          "height": 750,
+          "bytes": 203498,
+          "alt": "Palazzo Medici Riccardi · recreación artística con estética de videojuego renacentista",
+          "original_dimensions": [
+            1586,
+            992
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "1b8723c6939de8662c29d5aa7015bca69645b9bc4518d1c22a101240c99aa93f"
+        }
+      ],
+      "photo_credit": {
+        "author": "Yair Haklai",
+        "title": "File:Palazzo_Medici_Riccardi-Florence.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Palazzo_Medici_Riccardi-Florence.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Palazzo_Medici_Riccardi-Florence.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "date": "2008-04-23",
+        "retrieved": "2026-12-08"
+      },
+      "illustration": {
+        "generator": "OpenAI · herramienta integrada de generación de imágenes",
+        "is_game_screenshot": false,
+        "historical_reconstruction_certified": false,
+        "photo_reference_used": true,
+        "license": "CC BY-SA 3.0",
+        "reference_credit": "https://commons.wikimedia.org/wiki/File:Palazzo_Medici_Riccardi-Florence.jpg"
+      },
+      "notes": []
+    },
+    {
+      "id": "san-lorenzo",
+      "name": "San Lorenzo",
+      "images": [
+        {
+          "file": "./assets/images/san-lorenzo-real.webp",
+          "type": "photograph",
+          "label": "Fotografía real",
+          "width": 1200,
+          "height": 750,
+          "bytes": 155744,
+          "alt": "San Lorenzo · fotografía del lugar",
+          "original_dimensions": [
+            1920,
+            1280
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "2ed26c5fc03ecb5fc49ad667b04ea81c9f1a6cfb76f8af7a866bd46aa140ada4"
+        },
+        {
+          "file": "./assets/images/san-lorenzo-recreacion.webp",
+          "type": "ai_illustration",
+          "label": "Recreación artística · IA",
+          "width": 1200,
+          "height": 750,
+          "bytes": 202052,
+          "alt": "San Lorenzo · recreación artística con estética de videojuego renacentista",
+          "original_dimensions": [
+            1586,
+            992
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "4773acac059262bdd86fe51c05d6b382cb3b36e505816ee7b1cd54d22b742814"
+        }
+      ],
+      "photo_credit": {
+        "author": "John Samuel",
+        "title": "File:Exterior of the Basilica of San Lorenzo (Florence) 01.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Basilica_of_San_Lorenzo_(Florence)_01.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Exterior_of_the_Basilica_of_San_Lorenzo_%28Florence%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "date": "2018-09-01 12:50:14",
+        "retrieved": "2026-12-08"
+      },
+      "illustration": {
+        "generator": "OpenAI · herramienta integrada de generación de imágenes",
+        "is_game_screenshot": false,
+        "historical_reconstruction_certified": false,
+        "photo_reference_used": true,
+        "license": "CC BY-SA 4.0",
+        "reference_credit": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Basilica_of_San_Lorenzo_(Florence).jpg"
+      },
+      "notes": []
+    },
+    {
+      "id": "ospedale-degli-innocenti",
+      "name": "Ospedale degli Innocenti",
+      "images": [
+        {
+          "file": "./assets/images/ospedale-degli-innocenti-real.webp",
+          "type": "photograph",
+          "label": "Fotografía real",
+          "width": 1200,
+          "height": 750,
+          "bytes": 180760,
+          "alt": "Ospedale degli Innocenti · fotografía del lugar",
+          "original_dimensions": [
+            1920,
+            1080
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "20d9b8391e0c106ede342b80388a2d33875d70aced3c9db3105c71b6c88785a8"
+        },
+        {
+          "file": "./assets/images/ospedale-degli-innocenti-recreacion.webp",
+          "type": "ai_illustration",
+          "label": "Recreación artística · IA",
+          "width": 1200,
+          "height": 750,
+          "bytes": 199074,
+          "alt": "Ospedale degli Innocenti · recreación artística con estética de videojuego renacentista",
+          "original_dimensions": [
+            1586,
+            992
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "5d5a34396679a97f24996a9e34e68b74bf5649c992be8e203b38426436bf52aa"
+        }
+      ],
+      "photo_credit": {
+        "author": "MenkinAlRire",
+        "title": "File:Florence,_Piazza_SS_Annunziata_with_Ospedale_degli_Innocenti_(1419-39)_and_part_of_SS_Annunziata_(1601).jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Florence,_Piazza_SS_Annunziata_with_Ospedale_degli_Innocenti_(1419-39)_and_part_of_SS_Annunziata_(1601).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Florence%2C_Piazza_SS_Annunziata_with_Ospedale_degli_Innocenti_%281419-39%29_and_part_of_SS_Annunziata_%281601%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "date": "2021-09-15 11:07:33",
+        "retrieved": "2026-12-08"
+      },
+      "illustration": {
+        "generator": "OpenAI · herramienta integrada de generación de imágenes",
+        "is_game_screenshot": false,
+        "historical_reconstruction_certified": false,
+        "photo_reference_used": true,
+        "license": "CC BY-SA 4.0",
+        "reference_credit": "https://commons.wikimedia.org/wiki/File:Florence,_Piazza_SS_Annunziata_with_Ospedale_degli_Innocenti_(1419-39)_and_part_of_SS_Annunziata_(1601).jpg"
+      },
+      "notes": []
+    },
+    {
+      "id": "loggia-dei-lanzi",
+      "name": "Loggia dei Lanzi",
+      "images": [
+        {
+          "file": "./assets/images/loggia-dei-lanzi-real.webp",
+          "type": "photograph",
+          "label": "Fotografía real",
+          "width": 1200,
+          "height": 750,
+          "bytes": 192448,
+          "alt": "Loggia dei Lanzi · fotografía del lugar",
+          "original_dimensions": [
+            1920,
+            1361
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "0daef4de49faea2c6673690223715a6c674eee469687303acbb4957e4503eee3"
+        },
+        {
+          "file": "./assets/images/loggia-dei-lanzi-recreacion.webp",
+          "type": "ai_illustration",
+          "label": "Recreación artística · IA",
+          "width": 1200,
+          "height": 750,
+          "bytes": 202960,
+          "alt": "Loggia dei Lanzi · recreación artística con estética de videojuego renacentista",
+          "original_dimensions": [
+            1586,
+            992
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "a5a6c0da03ac5817cef169bba47745da50e9a43cfc7a85fe5cc5a5e2d1a61e8a"
+        }
+      ],
+      "photo_credit": {
+        "author": "Francesco Bini",
+        "title": "File:Firenze,_loggia_dei_lanzi_(2020)_01.jpg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Firenze,_loggia_dei_lanzi_(2020)_01.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Firenze%2C_loggia_dei_lanzi_%282020%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "date": "2020-06-05 09:59:15",
+        "retrieved": "2026-12-08"
+      },
+      "illustration": {
+        "generator": "OpenAI · herramienta integrada de generación de imágenes",
+        "is_game_screenshot": false,
+        "historical_reconstruction_certified": false,
+        "photo_reference_used": false,
+        "license": "Contenido generado con IA; sin licencia fotográfica de terceros aplicada",
+        "reference_credit": null
+      },
+      "notes": []
+    },
+    {
+      "id": "palazzo-pitti",
+      "name": "Palazzo Pitti",
+      "images": [
+        {
+          "file": "./assets/images/palazzo-pitti-real.webp",
+          "type": "photograph",
+          "label": "Fotografía real",
+          "width": 1200,
+          "height": 750,
+          "bytes": 200718,
+          "alt": "Palazzo Pitti · fotografía del lugar",
+          "original_dimensions": [
+            1920,
+            1280
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "ef8b6632d2291388a12b65307d74eaaf6523c8fe1bf42e9763c7dfed00bc35be"
+        },
+        {
+          "file": "./assets/images/palazzo-pitti-recreacion.webp",
+          "type": "ai_illustration",
+          "label": "Recreación artística · IA",
+          "width": 1200,
+          "height": 750,
+          "bytes": 191154,
+          "alt": "Palazzo Pitti · recreación artística con estética de videojuego renacentista",
+          "original_dimensions": [
+            1586,
+            992
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "b6b82cd3793d9d4721e0577b4df8eb1ab70ddc4f2bc2e95123827f948e968d50"
+        }
+      ],
+      "photo_credit": {
+        "author": "Almaak",
+        "title": "File:Palazzo_Pitti_nel_tardo_pomeriggio.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Palazzo_Pitti_nel_tardo_pomeriggio.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Palazzo_Pitti_nel_tardo_pomeriggio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "date": "2011-03-31",
+        "retrieved": "2026-12-08"
+      },
+      "illustration": {
+        "generator": "OpenAI · herramienta integrada de generación de imágenes",
+        "is_game_screenshot": false,
+        "historical_reconstruction_certified": false,
+        "photo_reference_used": true,
+        "license": "CC BY-SA 3.0",
+        "reference_credit": "https://commons.wikimedia.org/wiki/File:Palazzo_Pitti_nel_tardo_pomeriggio.jpg"
+      },
+      "notes": []
+    },
+    {
+      "id": "santo-spirito",
+      "name": "Santo Spirito",
+      "images": [
+        {
+          "file": "./assets/images/santo-spirito-real.webp",
+          "type": "photograph",
+          "label": "Fotografía real",
+          "width": 1200,
+          "height": 750,
+          "bytes": 96644,
+          "alt": "Santo Spirito · fotografía del lugar",
+          "original_dimensions": [
+            1920,
+            1385
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "99380dd71811aae7f32fae6ab19082b5df882a6b000238a1bdef32c66893288f"
+        },
+        {
+          "file": "./assets/images/santo-spirito-recreacion.webp",
+          "type": "ai_illustration",
+          "label": "Recreación artística · IA",
+          "width": 1200,
+          "height": 750,
+          "bytes": 128066,
+          "alt": "Santo Spirito · recreación artística con estética de videojuego renacentista",
+          "original_dimensions": [
+            1586,
+            992
+          ],
+          "transform": "Recorte 8:5 y redimensionado; conversión WebP",
+          "sha256": "ff1b5f06f842b08d049fe839e73a0eae888437a4847feecc3f17ad6a34109d2c"
+        }
+      ],
+      "photo_credit": {
+        "author": "Lucarelli",
+        "title": "File:Chiesa_Santo_Spirito,_Firenze.jpg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Chiesa_Santo_Spirito,_Firenze.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Chiesa_Santo_Spirito%2C_Firenze.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "date": "2008",
+        "retrieved": "2026-12-08"
+      },
+      "illustration": {
+        "generator": "OpenAI · herramienta integrada de generación de imágenes",
+        "is_game_screenshot": false,
+        "historical_reconstruction_certified": false,
+        "photo_reference_used": true,
+        "license": "CC BY-SA 3.0",
+        "reference_credit": "https://commons.wikimedia.org/wiki/File:Chiesa_Santo_Spirito,_Firenze.jpg"
+      },
+      "notes": []
+    }
+  ]
+}
