@@ -1,4 +1,4 @@
-const VERSION='firenze-v1';
+const VERSION='firenze-v2';
 const SHELL=['./','./index.html','./styles.css','./app.js','./core.js','./map.js','./sound.js','./data/places.js','./data/image-credits.json','./assets/map.webp','./assets/mesh.svg','./assets/skyline.webp','./assets/fonts/cinzel.ttf','./assets/fonts/cormorant.ttf','./assets/icon-192.png','./assets/icon-512.png','./manifest.webmanifest'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(VERSION).then(cache=>cache.addAll(SHELL)));});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('firenze-')&&k!==VERSION).map(k=>caches.delete(k)))));});
