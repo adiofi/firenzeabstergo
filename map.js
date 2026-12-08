@@ -47,7 +47,13 @@ export class FirenzeMap {
   this.x=ww>w?clamp(this.x,w-ww-70,70):(w-ww)/2;
   this.y=wh>h?clamp(this.y,h-wh-80,140):clamp(this.y,40,Math.max(40,h-wh));
   this.world.style.transform=`translate(${this.x}px,${this.y}px) scale(${this.scale})`;this.world.style.setProperty('--marker-scale',1/this.scale);
-  this.buttons.forEach(b=>b.classList.toggle('crowded',this.scale<.46&&['duomo'].includes(b.dataset.id)));
+  this.buttons.forEach((b,index)=>{
+   b.classList.toggle('crowded',this.scale<.46&&['duomo'].includes(b.dataset.id));
+   // Keep the entire label on the same side of the pin as the visible map.
+   const place=this.places[index],pos=project(place.lat,place.lon),screenX=this.x+pos.x*this.scale;
+   b.classList.toggle('label-left',screenX<100);
+   b.classList.toggle('label-right',screenX>w-100);
+  });
  }
  select(id,visited){this.buttons.forEach(b=>{b.classList.toggle('selected',b.dataset.id===id);b.classList.toggle('visited',visited.has(b.dataset.id));b.setAttribute('aria-pressed',String(b.dataset.id===id));});}
 }
