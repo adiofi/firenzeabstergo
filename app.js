@@ -1,7 +1,7 @@
 import {places,byId,imagePath} from './data/places.js';
 import {createStore,mapLinks} from './core.js';
 import {Sound} from './sound.js';
-import {FirenzeMap} from './map.js';
+import {FirenzeMap} from './map.js?v=3';
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 let storage;try{storage=localStorage;}catch{}
 const store=createStore(storage,places.map(p=>p.id));
